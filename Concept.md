@@ -119,6 +119,4 @@ Sales can now focus exclusively on the **"how":** solution fit, pricing, timelin
 4. **Phase 4:** Certification Program for Practitioners  
 5. **Phase 5:** SaaS Tooling & Enterprise Scaling  
 
----
-
-## Repository Structure (GitHub)
+----
